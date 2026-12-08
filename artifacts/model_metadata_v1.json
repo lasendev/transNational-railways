@@ -1,0 +1,155 @@
+{
+  "model_name": "Logistic Regression OHE balanced",
+  "model_version": "tnr-model-v2.0-20261205T064152Z",
+  "trained_at": "2026-12-05T06:41:52.572050+00:00",
+  "random_state": 42,
+  "training_rows": 79998,
+  "decision_threshold": 0.11301109846036683,
+  "threshold_cost_assumptions": {
+    "average_delay_minutes": 10,
+    "delay_cost_per_minute_gbp": 250,
+    "false_alarm_inspection_cost_gbp": 50
+  },
+  "expected_dtypes": {
+    "origin": "object",
+    "dest": "object",
+    "location": "object",
+    "dwell_time": "float64",
+    "on_train_bookings": "float64",
+    "on_train_forecast": "float64",
+    "off_train_bookings": "float64",
+    "off_train_forecast": "float64",
+    "temp": "float64",
+    "feels_like": "float64",
+    "temp_min": "float64",
+    "temp_max": "float64",
+    "pressure": "float64",
+    "humidity": "float64",
+    "wind_speed": "float64",
+    "rain_1h": "float64",
+    "snow_1h": "float64",
+    "clouds_all": "float64",
+    "weather_main": "object",
+    "year": "int64",
+    "month": "object",
+    "day": "object",
+    "location_hour": "int64",
+    "location_part_of_day": "object",
+    "origin_part_of_day": "object",
+    "dest_part_of_day": "object",
+    "train_route_id": "object",
+    "train_service": "int64"
+  },
+  "feature_columns": [
+    "origin",
+    "dest",
+    "location",
+    "dwell_time",
+    "on_train_bookings",
+    "on_train_forecast",
+    "off_train_bookings",
+    "off_train_forecast",
+    "temp",
+    "feels_like",
+    "temp_min",
+    "temp_max",
+    "pressure",
+    "humidity",
+    "wind_speed",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_main",
+    "year",
+    "month",
+    "day",
+    "location_hour",
+    "location_part_of_day",
+    "origin_part_of_day",
+    "dest_part_of_day",
+    "train_route_id",
+    "train_service"
+  ],
+  "training_reference_stats": {
+    "incident_probability": {
+      "edges": [
+        -1000000000000.0,
+        0.19339520853761893,
+        0.26867244517153266,
+        0.32836581125327996,
+        0.38348978340934603,
+        0.43775749342857295,
+        0.49292144417469375,
+        0.5493038373870875,
+        0.6097472877531191,
+        0.6895035676418324,
+        1000000000000.0
+      ],
+      "proportions": [
+        0.10000250006250125,
+        0.10000250006250125,
+        0.10000250006250125,
+        0.099989999749995,
+        0.10000250006250125,
+        0.10000250006250125,
+        0.099989999749995,
+        0.10000250006250125,
+        0.10000250006250125,
+        0.10000250006250125
+      ]
+    },
+    "dwell_time": {
+      "edges": [
+        -1000000000000.0,
+        2.0,
+        3.0,
+        8.0,
+        10.0,
+        1000000000000.0
+      ],
+      "proportions": [
+        0.16200510509137533,
+        0.37177537608131656,
+        0.26018302286019507,
+        0.021004181840207723,
+        0.18503231412690543
+      ]
+    },
+    "total_bookings": {
+      "edges": [
+        -1000000000000.0,
+        6.0,
+        16.0,
+        24.0,
+        34.0,
+        46.0,
+        61.0,
+        81.0,
+        110.0,
+        165.0,
+        1000000000000.0
+      ],
+      "proportions": [
+        0.09160229005830117,
+        0.10624015600312006,
+        0.09263981599631993,
+        0.10234005850117002,
+        0.10395259881447629,
+        0.10199004975099502,
+        0.10025250631262625,
+        0.09885247131192625,
+        0.10131503287565752,
+        0.1008150203754075
+      ]
+    }
+  },
+  "held_out_metrics_at_cost_threshold": {
+    "accuracy": 0.1734,
+    "balanced_accuracy": 0.5145670959808437,
+    "precision": 0.14984048574662961,
+    "recall": 0.9965776865160849,
+    "f1": 0.2605117194489175,
+    "roc_auc": 0.7349610383697492,
+    "pr_auc": 0.3444531634585234
+  }
+}

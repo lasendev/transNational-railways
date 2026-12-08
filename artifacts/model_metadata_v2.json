@@ -1,0 +1,141 @@
+{
+  "model_name": "Random Forest",
+  "model_version": "tnr-model-v2.0-20261206T055900Z",
+  "trained_at": "2026-12-06T05:59:01.009613+00:00",
+  "random_state": 42,
+  "training_rows": 79998,
+  "decision_threshold": 0.70712890711864,
+  "expected_dtypes": {
+    "origin": "object",
+    "dest": "object",
+    "location": "object",
+    "dwell_time": "float64",
+    "on_train_bookings": "float64",
+    "on_train_forecast": "float64",
+    "off_train_bookings": "float64",
+    "off_train_forecast": "float64",
+    "temp": "float64",
+    "feels_like": "float64",
+    "temp_min": "float64",
+    "temp_max": "float64",
+    "pressure": "float64",
+    "humidity": "float64",
+    "wind_speed": "float64",
+    "rain_1h": "float64",
+    "snow_1h": "float64",
+    "clouds_all": "float64",
+    "weather_main": "object",
+    "year": "int64",
+    "month": "object",
+    "day": "object",
+    "location_hour": "int64",
+    "location_part_of_day": "object",
+    "origin_part_of_day": "object",
+    "dest_part_of_day": "object",
+    "train_route_id": "object",
+    "train_service": "int64"
+  },
+  "feature_columns": [
+    "origin",
+    "dest",
+    "location",
+    "dwell_time",
+    "on_train_bookings",
+    "on_train_forecast",
+    "off_train_bookings",
+    "off_train_forecast",
+    "temp",
+    "feels_like",
+    "temp_min",
+    "temp_max",
+    "pressure",
+    "humidity",
+    "wind_speed",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_main",
+    "year",
+    "month",
+    "day",
+    "location_hour",
+    "location_part_of_day",
+    "origin_part_of_day",
+    "dest_part_of_day",
+    "train_route_id",
+    "train_service"
+  ],
+  "training_reference_stats": {
+    "incident_probability": {
+      "edges": [
+        -1000000000000.0,
+        0.13032429393647949,
+        0.1791373939757405,
+        0.21723165638582412,
+        0.25515437274158065,
+        0.2971693210869255,
+        0.3446215160251997,
+        0.39577720878857325,
+        0.45122080994588404,
+        0.5273598905705325,
+        1000000000000.0
+      ],
+      "proportions": [
+        0.10000250006250093,
+        0.10000250006250093,
+        0.10000250006250093,
+        0.10000250006250093,
+        0.09997749943749155,
+        0.10000250006250093,
+        0.10000250006250093,
+        0.10000250006250093,
+        0.10000250006250093,
+        0.10000250006250093
+      ]
+    },
+    "dwell_time": {
+      "edges": [
+        -1000000000000.0,
+        2.0,
+        3.0,
+        8.0,
+        10.0,
+        1000000000000.0
+      ],
+      "proportions": [
+        0.16200510509137533,
+        0.37177537608131656,
+        0.26018302286019507,
+        0.021004181840207723,
+        0.18503231412690543
+      ]
+    },
+    "total_bookings": {
+      "edges": [
+        -1000000000000.0,
+        6.0,
+        16.0,
+        24.0,
+        34.0,
+        46.0,
+        61.0,
+        81.0,
+        110.0,
+        165.0,
+        1000000000000.0
+      ],
+      "proportions": [
+        0.09160229005830117,
+        0.10624015600312006,
+        0.09263981599631993,
+        0.10234005850117002,
+        0.10395259881447629,
+        0.10199004975099502,
+        0.10025250631262625,
+        0.09885247131192625,
+        0.10131503287565752,
+        0.1008150203754075
+      ]
+    }
+  }
+}
